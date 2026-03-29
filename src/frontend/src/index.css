@@ -1,0 +1,68 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=JetBrains+Mono:wght@400;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.375rem;
+    /* Cyberpunk dark palette */
+    --background: 0.098 0.024 260;
+    --foreground: 0.953 0.018 260;
+    --card: 0.138 0.029 260;
+    --card-foreground: 0.953 0.018 260;
+    --popover: 0.138 0.029 260;
+    --popover-foreground: 0.953 0.018 260;
+    --primary: 0.818 0.165 205;
+    --primary-foreground: 0.098 0.024 260;
+    --secondary: 0.174 0.04 260;
+    --secondary-foreground: 0.953 0.018 260;
+    --muted: 0.174 0.04 260;
+    --muted-foreground: 0.726 0.028 260;
+    --accent: 0.649 0.283 320;
+    --accent-foreground: 0.098 0.024 260;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    --border: 0.228 0.035 260;
+    --input: 0.228 0.035 260;
+    --ring: 0.818 0.165 205;
+    --chart-1: 0.818 0.165 205;
+    --chart-2: 0.649 0.283 320;
+    --chart-3: 0.769 0.188 70.08;
+    --chart-4: 0.627 0.265 303.9;
+    --chart-5: 0.645 0.246 16.439;
+    --sidebar: 0.114 0.026 260;
+    --sidebar-foreground: 0.953 0.018 260;
+    --sidebar-primary: 0.818 0.165 205;
+    --sidebar-primary-foreground: 0.098 0.024 260;
+    --sidebar-accent: 0.174 0.04 260;
+    --sidebar-accent-foreground: 0.953 0.018 260;
+    --sidebar-border: 0.228 0.035 260;
+    --sidebar-ring: 0.818 0.165 205;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Bricolage Grotesque", system-ui, sans-serif;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: oklch(0.114 0.026 260);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: oklch(0.228 0.035 260);
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: oklch(0.818 0.165 205 / 0.5);
+  }
+}
